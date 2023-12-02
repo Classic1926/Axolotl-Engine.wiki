@@ -1,5 +1,5 @@
 **[Haxe: 4.2.5](https://haxe.org/download/version/4.2.5/)**
-
+# Versions
 `flixel 4.11.0`<br>
 `lime 7.9.0`<br>
 `flixel-addons 3.0.2`<br>
@@ -8,7 +8,7 @@
 `hxCodec 2.5.1`<br>
 `openfl 9.1.0`<br>
 <br>
-Install:<br>
+# Install
 `haxelib install lime 7.9.0`<br>
 `haxelib install openfl 9.1.0`<br>
 `haxelib install flixel 4.11.0`<br>
@@ -17,7 +17,7 @@ Install:<br>
 `haxelib install hxCodec 2.5.1`<br>
 `haxelib install flixel-tools 1.5.1`<br>
 
-Other Installs (If you don't have them already):<br>
+# Other Installs (If you don't have them already)
 `haxelib install hscript`<br>
 `haxelib install newgrounds`<br>
 `haxelib run flixel-tools setup`<br>
@@ -26,7 +26,7 @@ Other Installs (If you don't have them already):<br>
 `haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc`<br>
 `haxelib git flixel-addons https://github.com/HaxeFlixel/flixel-addons`<br>
 
-Set:<br>
+# Set
 `haxelib set lime 7.9.0`<br>
 `haxelib set openfl 9.1.0`<br>
 `haxelib set flixel 4.11.0`<br>
